@@ -1,0 +1,20 @@
+# 🌟 Welcome to Nostr: Getting Started 🌟
+
+A beginner's guide to help you dive into the world of Nostr.
+
+## 🚀 Getting Started
+
+📘 [Alby Guide to Getting started](https://blog.getalby.com/how-to-use-nostr-with-the-alby-extension/) (recommended)
+
+## 🌐 Helpful Links
+
+- 🌟 [Nostr How: Get Started](https://nostr.how/en/get-started)
+- 💡 [Use Nostr](https://usenostr.org/)
+- 📰 [Forbes Article: How to Get Started with Nostr](https://www.forbes.com/sites/digital-assets/2023/04/11/how-to-get-started-with-nostr/?sh=19a6497a406b)
+- ⚙️ [The Bitcoin Manual: Setup Nostr Account](https://thebitcoinmanual.com/articles/setup-nostr-account/)
+- 🛠️ [GitHub Discussion: Nostr Console](https://github.com/vishalxl/nostr_console/discussions/31)
+- 📚 [Nostr Resources](https://nostr-resources.com/)
+- 🎁 [Use Less Guide: Nostr Resources](https://uselessshit.co/resources/nostr/)
+- 🔑 [Nostr: Get Started](https://nostr.com/get-started)
+
+Explore these resources and start your Nostr journey today! 🚀
