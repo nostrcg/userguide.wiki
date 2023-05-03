@@ -15,6 +15,9 @@ A beginner's guide to help you dive into the world of Nostr.
 - 🛠️ [GitHub Discussion: Nostr Console](https://github.com/vishalxl/nostr_console/discussions/31)
 - 📚 [Nostr Resources](https://nostr-resources.com/)
 - 🎁 [Use Less Guide: Nostr Resources](https://uselessshit.co/resources/nostr/)
-- 🔑 [Nostr: Get Started](https://nostr.com/get-started)
+- 🔑 [Nostr.com: Get Started](https://nostr.com/get-started)
+- 🔗 [Nostr-ings: Connecting Nodes](https://nostr-ings.com/)
+- 🌍 [Nostr Network](https://www.nostr.net/)
+- 💎 [GitHub: Awesome Nostr](https://github.com/aljazceru/awesome-nostr)
 
 Explore these resources and start your Nostr journey today! 🚀
