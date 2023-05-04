@@ -19,5 +19,6 @@ A beginner's guide to help you dive into the world of Nostr.
 - 🔗 [Nostr-ings: Connecting Nodes](https://nostr-ings.com/)
 - 🌍 [Nostr Network](https://www.nostr.net/)
 - 💎 [GitHub: Awesome Nostr](https://github.com/aljazceru/awesome-nostr)
+- 🚀 [Bitcoin Nostr: Getting Started](https://bitcoinnostr.com/#start)
 
 Explore these resources and start your Nostr journey today! 🚀
