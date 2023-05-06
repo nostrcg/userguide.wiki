@@ -9,6 +9,7 @@ A beginner's guide to help you dive into the world of Nostr.
 ## 🌐 Helpful Links
 
 - 🌟 [Nostr How: Get Started](https://nostr.how/en/get-started)
+- 💎 [Nostr newbie guilde](https://docs.google.com/presentation/d/1xx5mHL2KuJ-xwHEK7hhx1Mag42-TooEM-LYX04p4qV8/edit#slide=id.p)
 - 💡 [Use Nostr](https://usenostr.org/)
 - 📰 [Forbes Article: How to Get Started with Nostr](https://www.forbes.com/sites/digital-assets/2023/04/11/how-to-get-started-with-nostr/?sh=19a6497a406b)
 - ⚙️ [The Bitcoin Manual: Setup Nostr Account](https://thebitcoinmanual.com/articles/setup-nostr-account/)
