@@ -1,0 +1,1 @@
+- [Video - top ten 10 nostr tips](https://www.youtube.com/watch?v=7hgZFS5K6kA)
