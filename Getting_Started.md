@@ -2,9 +2,10 @@
 
 A beginner's guide to help you dive into the world of Nostr.
 
-## 🚀 Getting Started
+## 🚀 Getting Started (Alby)
 
-📘 [Alby Guide to Getting started](https://blog.getalby.com/how-to-use-nostr-with-the-alby-extension/) (recommended)
+- 🌟 [How to Set Up Nostr Using GetAlby and Snort.social](https://worldtravelambitions.notion.site/worldtravelambitions/How-to-Set-Up-Nostr-Using-GetAlby-and-Snort-social-c3fabb2ecc8d465dba0e73a3f1c2558a)
+- 📘 [Alby Guide to Getting started](https://blog.getalby.com/how-to-use-nostr-with-the-alby-extension/) 
 
 ## 🌐 Helpful Links
 
