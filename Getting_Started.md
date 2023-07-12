@@ -28,5 +28,6 @@ A beginner's guide to help you dive into the world of Nostr.
 - 🛠️ [Habla News: Nostr Welcome](https://habla.news/a/naddr1qqyrzd3svcur2etzqy2hwumn8ghj7un9d3shjtnwdaehgu3wvfnj7q3qwqxnmc6t9y550pjjmcdyzuuw5je43xp35ak34h7xz27k7fffl53qxpqqqp65ws26lp7)
 - 🎁 [Video - How to use Nostr in 30 minutes](https://www.youtube.com/watch?v=AiW1zttyblU)
 - ⚙️ [Whynostr](https://whynostr.com/)
+- 📰 [Nostr Guide](https://www.benwehrman.com/nostr-guide/)
 
 Explore these resources and start your Nostr journey today! 🚀
