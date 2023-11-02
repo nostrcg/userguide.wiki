@@ -31,4 +31,10 @@ A beginner's guide to help you dive into the world of Nostr.
 - 📰 [Nostr Guide](https://www.benwehrman.com/nostr-guide/)
 - 🛠️ [Nostr Videos](https://pinstr.app/p/npub18c556t7n8xa3df2q82rwxejfglw5przds7sqvefylzjh8tjne28qld0we7/Playlist%20of%20Nostr%20Videos)
 
+## Videos
+
+- Max https://www.youtube.com/watch?v=kifwECtwjJQ
+- Rhett https://www.youtube.com/watch?v=yIccRIEr2gQ
+- Chris https://www.youtube.com/watch?v=Czkv54pQfTI
+
 Explore these resources and start your Nostr journey today! 🚀
