@@ -29,5 +29,6 @@ A beginner's guide to help you dive into the world of Nostr.
 - 🎁 [Video - How to use Nostr in 30 minutes](https://www.youtube.com/watch?v=AiW1zttyblU)
 - ⚙️ [Whynostr](https://whynostr.com/)
 - 📰 [Nostr Guide](https://www.benwehrman.com/nostr-guide/)
+- 🛠️ [Nostr Videos](https://pinstr.app/p/npub18c556t7n8xa3df2q82rwxejfglw5przds7sqvefylzjh8tjne28qld0we7/Playlist%20of%20Nostr%20Videos)
 
 Explore these resources and start your Nostr journey today! 🚀
