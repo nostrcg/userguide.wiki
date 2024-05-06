@@ -150,3 +150,6 @@
 
 Some others index on:
 https://nostrapps.com/
+
+
+Thanks to [Decentralisimo](https://nostr.at/nevent1qqsgx5snqdl2ujxhug5qkmmgkqn5ej6vhwpu4usfz03gt4n24qcfcwspz3mhxue69uhhyetvv9ujumn0wd68ytnzvupzpf0wg36k3g3hygndv3cp8f2j284v0hfh4dqgqjj3yxnreck2w4qp3u3qpf)
