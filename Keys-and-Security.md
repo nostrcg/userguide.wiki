@@ -34,7 +34,7 @@ Every time you paste your nsec into an app, that app holds your whole identity. 
 
 **🍎 iPhone: [Aegis](https://github.com/ZharlieW/Aegis)** (beta, via TestFlight). An Android version is on its GitHub page too. iPhone apps can't talk to each other directly, so iPhone signers work as a *bunker*: the app connects with a `bunker://…` or `nostrconnect://…` link or QR code. Fewer apps support this on iPhone so far.
 
-**🧑‍💻 Power users:** run your own always-on remote signer with [nsecBunker](https://github.com/kind-0/nsecbunkerd).
+**🧑‍💻 Power users:** run your own remote signer from the command line with [`nak bunker`](https://github.com/fiatjaf/nak).
 
 Starting from scratch? [**nstart.me**](https://nstart.me) creates your key, saves an encrypted backup, and can optionally set up a bunker login.
 
