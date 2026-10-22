@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img" aria-label="Zaps: Tip creators (optional)">
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2104"/><stop offset="0.55" stop-color="#a35a06"/><stop offset="1" stop-color="#e3a008"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e6dafc"/></marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6ee7b7"/></marker>
+  </defs>
+  <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#fff} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}</style>
+  <rect width="480" height="240" rx="24" fill="url(#t)"/>
+  <circle cx="402" cy="70" r="41" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/><g transform="translate(402 70) scale(0.812)" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 -32 L-15 4 H1 L-6 32 L15 -4 H-1 Z" stroke-linejoin="round"/></g>
+  <text x="36" y="160" font-size="54" font-weight="800" letter-spacing="-1">Zaps</text>
+  <text x="38" y="206" font-size="32" fill-opacity=".92">Tip creators (optional)</text>
+</svg>

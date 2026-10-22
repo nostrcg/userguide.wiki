@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="How a zap works: tap the lightning button on a post, your connected wallet pays, and the sats arrive with the creator in seconds.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2104"/><stop offset="0.55" stop-color="#a35a06"/><stop offset="1" stop-color="#e3a008"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e6dafc"/></marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6ee7b7"/></marker>
+  </defs>
+  <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#fff} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}</style>
+  <rect width="640" height="300" rx="24" fill="url(#bg)"/>
+  <circle cx="110" cy="110" r="50" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/><g transform="translate(110 110) scale(1.000)" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 -32 L-15 4 H1 L-6 32 L15 -4 H-1 Z" stroke-linejoin="round"/></g>
+  <text x="110" y="214" font-size="26" font-weight="800" text-anchor="middle">Tap zap</text>
+  <text x="110" y="250" font-size="22" text-anchor="middle" fill-opacity=".9">on a post</text>
+  <circle cx="320" cy="110" r="50" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/><g transform="translate(320 110) scale(1.000)" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="-28" y="-20" width="56" height="42" rx="8"/><path d="M-28 -8 H20 M28 -2 H14 A6 6 0 0 0 14 10 H28"/></g>
+  <text x="320" y="214" font-size="26" font-weight="800" text-anchor="middle">Your wallet</text>
+  <text x="320" y="250" font-size="22" text-anchor="middle" fill-opacity=".9">pays</text>
+  <circle cx="530" cy="110" r="50" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/><g transform="translate(530 110) scale(1.000)" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="12"/><path d="M-24 28 C-24 8 24 8 24 28"/></g>
+  <text x="530" y="214" font-size="26" font-weight="800" text-anchor="middle">Creator</text>
+  <text x="530" y="250" font-size="22" text-anchor="middle" fill-opacity=".9">gets sats</text>
+  <path d="M172 110 H256" stroke="#e6dafc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <path d="M382 110 H466" stroke="#e6dafc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <text x="215" y="92" font-size="19" text-anchor="middle" style="fill:#fff3d6">21 sats</text>
+  <text x="425" y="92" font-size="19" text-anchor="middle" style="fill:#fff3d6">~2 sec</text>
+  </svg>

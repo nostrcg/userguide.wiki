@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-label="Your two keys. npub, the public key, is like your username: share it freely. nsec, the private key, is like a password that can never be reset: keep it secret and back it up.">
+  <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#fff} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}</style>
+  <rect x="0" y="0" width="640" height="210" rx="22" fill="#0b7a53"/>
+  <text x="34" y="56" font-size="32" font-weight="800">npub · public key</text>
+  <text x="34" y="92" font-size="21" class="mono" fill-opacity=".9">npub1x7q3… (yours is longer)</text>
+  <text x="34" y="138" font-size="24" font-weight="700">Like your username</text>
+  <text x="34" y="178" font-size="22">✓ Share it anywhere  ✓ Friends find you</text>
+  <rect x="0" y="230" width="640" height="210" rx="22" fill="#b3203a"/>
+  <text x="34" y="286" font-size="32" font-weight="800">nsec · private key</text>
+  <text x="34" y="322" font-size="21" class="mono" fill-opacity=".9">nsec1 ••••••••••••••••••</text>
+  <text x="34" y="368" font-size="24" font-weight="700">Like a password that can't be reset</text>
+  <text x="34" y="408" font-size="22">✗ Never share it  ✓ Back it up today</text>
+</svg>

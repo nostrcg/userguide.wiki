@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="How a signer works: each app asks the signer to approve an action; the signer holds your key and sends back only a signature, so your key never leaves it.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a0b4d"/><stop offset="0.55" stop-color="#4c1590"/><stop offset="1" stop-color="#7a2fe0"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e6dafc"/></marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6ee7b7"/></marker>
+  </defs>
+  <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#fff} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}</style>
+  <rect width="640" height="400" rx="24" fill="url(#bg)"/>
+  <text x="32" y="52" font-size="20" font-weight="700" fill="#e6dafc" style="fill:#e6dafc" letter-spacing="2">APPS ASK · YOUR KEY STAYS PUT</text>
+  <rect x="32" y="98" width="196" height="60" rx="14" fill="#ffffff" fill-opacity=".12" stroke="#e6dafc" stroke-opacity=".7" stroke-width="2"/><text x="130.0" y="136.0" font-size="23" font-weight="700" text-anchor="middle">Primal</text>
+  <rect x="32" y="190" width="196" height="60" rx="14" fill="#ffffff" fill-opacity=".12" stroke="#e6dafc" stroke-opacity=".7" stroke-width="2"/><text x="130.0" y="228.0" font-size="23" font-weight="700" text-anchor="middle">Amethyst</text>
+  <rect x="32" y="282" width="196" height="60" rx="14" fill="#ffffff" fill-opacity=".12" stroke="#e6dafc" stroke-opacity=".7" stroke-width="2"/><text x="130.0" y="320.0" font-size="23" font-weight="700" text-anchor="middle">Any app</text>
+  <rect x="380" y="100" width="228" height="236" rx="22" fill="#ffffff"/>
+  <circle cx="494" cy="178" r="44" fill="#5b1aa8"/><g transform="translate(494 178) scale(0.812)" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><circle cx="-12" cy="0" r="14"/><path d="M2 0 H30 M22 0 V12 M30 0 V9"/></g>
+  <text x="494" y="262" font-size="28" font-weight="800" text-anchor="middle" style="fill:#2a0b4d">Signer</text>
+  <text x="494" y="296" font-size="20" text-anchor="middle" style="fill:#4c1590">Amber · Alby · Aegis</text>
+  <path d="M236 120 H370" stroke="#e6dafc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <path d="M370 140 H236" stroke="#6ee7b7" stroke-width="3" fill="none" marker-end="url(#arrg)"/>
+  <path d="M236 212 H370" stroke="#e6dafc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <path d="M370 232 H236" stroke="#6ee7b7" stroke-width="3" fill="none" marker-end="url(#arrg)"/>
+  <path d="M236 304 H370" stroke="#e6dafc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <path d="M370 324 H236" stroke="#6ee7b7" stroke-width="3" fill="none" marker-end="url(#arrg)"/>
+  <text x="303" y="106" font-size="17" text-anchor="middle" style="fill:#e6dafc">OK to post?</text>
+  <text x="303" y="164" font-size="17" text-anchor="middle" style="fill:#6ee7b7">✓ signed</text>
+  </svg>

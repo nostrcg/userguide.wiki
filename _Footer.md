@@ -1,0 +1,1 @@
+<sub>Last reviewed **22 October 2026** · Nostr User Guide, a [nostrcg](https://github.com/nostrcg) community project · Something out of date? [Open an issue](https://github.com/nostrcg/userguide/issues)</sub>
