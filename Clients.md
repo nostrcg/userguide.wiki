@@ -81,7 +81,6 @@ Nostr apps are called **clients**. Every one of them works with the same account
 ## 🧰 Handy tools
 
 - [**nstart.me**](https://nstart.me): guided account creation with a safe backup. Great for helping a friend join.
-- [**following.space**](https://following.space): follow packs. Follow a whole list of people on a topic in one tap.
 - [**njump.me**](https://njump.me): opens any Nostr post or profile as a normal web page, so you can share it with people who aren't on Nostr.
 - [**nos.today**](https://nos.today) · [**ants.sh**](https://ants.sh): search across Nostr.
 - [**nostr.build**](https://nostr.build) · [**nostrcheck.me**](https://nostrcheck.me): upload images and video. Most apps do this for you.

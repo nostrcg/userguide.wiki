@@ -6,7 +6,7 @@
 
 1. **Get an app.** iPhone: [Damus](https://damus.io) or [Primal](https://primal.net). Android: [Amethyst](https://amethyst.social) or [Primal](https://primal.net). Computer: [jumble.social](https://jumble.social) or [primal.net](https://primal.net). ([All apps](Clients))
 2. **Create an account and save your key.** One tap, plus two minutes to back up your key.
-3. **Follow 20 people and say hi.** Grab a [follow pack](https://following.space), then post with `#introductions`.
+3. **Follow 20 people and say hi.** Take your app's suggestions, then post with `#introductions`.
 
 <p align="center"><a href="https://github.com/nostrcg/userguide/wiki/Getting_Started"><img src="https://raw.githubusercontent.com/wiki/nostrcg/userguide/images/btn-start.svg" width="280" alt="Start the guide"></a></p>
 

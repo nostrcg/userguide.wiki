@@ -4,7 +4,7 @@ Pick and choose. Each one takes a minute or two.
 
 ## 🌱 Make your feed great
 
-- **Use follow packs.** Many apps show them during sign-up, and [following.space](https://following.space) has hundreds more. Follow a whole topic in one tap and unfollow anyone later.
+- **Use follow packs.** Many apps show ready-made lists of people by topic during sign-up. Follow a whole topic in one tap and unfollow anyone later.
 - **Reply more than you post.** Thoughtful replies are the fastest way to get noticed and make friends.
 - **Try other feeds.** Most apps have tabs beyond *Following*: trending, popular with your follows, topic feeds and relay feeds. Primal, Jumble and Coracle are especially good at this.
 - **Use more than one app.** For example, Damus or Amethyst on your phone for scrolling, YakiHonne on your computer for writing, and 0xchat for private messages. Same account everywhere.

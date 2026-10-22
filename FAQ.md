@@ -74,7 +74,7 @@ Yes, and it's one of Nostr's best features. Log into any app with the same key, 
 
 <br>
 
-- Follow **follow packs**, curated lists by topic, at [following.space](https://following.space).
+- Accept your app's suggestions during sign-up. Many offer **follow packs**, ready-made lists of people by topic.
 - Search hashtags such as `#introductions`, `#asknostr`, `#photography` or `#music`.
 - Ask friends for their **npub** and paste it into search. Look for an `npub…` in their X, Bluesky or Instagram bio.
 - Post an introduction with `#introductions`. People really do say hello.

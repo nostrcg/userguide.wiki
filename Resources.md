@@ -14,7 +14,6 @@ Every link checked on **22 October 2026**. We removed dozens of links from the o
 
 - [**nostrapps.com**](https://nostrapps.com): a catalogue of Nostr apps by category.
 - [**Zapstore**](https://zapstore.dev): an Android app store full of Nostr apps.
-- [**following.space**](https://following.space): follow packs, curated lists of people to follow.
 - [**nostr.watch**](https://nostr.watch): live relay status.
 - [**nwc.dev**](https://nwc.dev): wallets and apps that support Nostr Wallet Connect.
 

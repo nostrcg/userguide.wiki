@@ -49,8 +49,7 @@ In **Edit profile**, add:
 
 An empty feed is the #1 reason people give up. Fix it fast:
 
-- **Follow a pack.** [following.space](https://following.space) has ready-made lists by topic: art, photography, tech, music, books, countries and more. One tap follows the whole list.
-- **Accept your app's suggestions** during sign-up.
+- **Accept your app's suggestions** during sign-up. Many apps offer ready-made lists of people by topic, which you can follow in one tap.
 - **Search for things you love**, such as `#photography`, `#books`, `#gardening` or `#music`.
 - **Bring your friends.** Search their name, look for an `npub…` in their X, Bluesky or Instagram bio, or just ask them for it. Post *your* npub on your old accounts so people can find you.
 
